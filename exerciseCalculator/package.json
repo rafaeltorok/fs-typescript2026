@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "calculateExercises": "node ./exerciseCalculator.ts"
+    "calculateExercises": "tsc && node ./exerciseCalculator.ts"
   },
   "keywords": [],
   "author": "",
